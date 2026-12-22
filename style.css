@@ -1,0 +1,47 @@
+@font-face { font-family: 'DM Serif Display'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/dm-serif-display-latin-400-italic.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+FEFF,U+FFFD; }
+@font-face { font-family: 'DM Serif Display'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/dm-serif-display-latin-ext-400-italic.woff2) format('woff2'); unicode-range: U+0100-02AF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: Manrope; font-weight: 400; font-display: swap; src: url(fonts/manrope-latin-400-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+FEFF,U+FFFD; }
+@font-face { font-family: Manrope; font-weight: 400; font-display: swap; src: url(fonts/manrope-latin-ext-400-normal.woff2) format('woff2'); unicode-range: U+0100-02AF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: Manrope; font-weight: 600; font-display: swap; src: url(fonts/manrope-latin-600-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+FEFF,U+FFFD; }
+@font-face { font-family: Manrope; font-weight: 600; font-display: swap; src: url(fonts/manrope-latin-ext-600-normal.woff2) format('woff2'); unicode-range: U+0100-02AF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: Manrope; font-weight: 700; font-display: swap; src: url(fonts/manrope-latin-700-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+FEFF,U+FFFD; }
+@font-face { font-family: Manrope; font-weight: 700; font-display: swap; src: url(fonts/manrope-latin-ext-700-normal.woff2) format('woff2'); unicode-range: U+0100-02AF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: Manrope; font-weight: 800; font-display: swap; src: url(fonts/manrope-latin-800-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+FEFF,U+FFFD; }
+@font-face { font-family: Manrope; font-weight: 800; font-display: swap; src: url(fonts/manrope-latin-ext-800-normal.woff2) format('woff2'); unicode-range: U+0100-02AF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+
+html { background: #0E071A; }
+body { margin: 0; background: #0E071A; color: #F4F1F8; font-family: Manrope, system-ui, -apple-system, Roboto, sans-serif; -webkit-text-size-adjust: 100%; }
+[hidden] { display: none !important; }
+.wrap { box-sizing: border-box; max-width: 480px; margin: 0 auto; padding: calc(28px + env(safe-area-inset-top, 0px)) calc(22px + env(safe-area-inset-right, 0px)) calc(28px + env(safe-area-inset-bottom, 0px)) calc(22px + env(safe-area-inset-left, 0px)); display: flex; flex-direction: column; gap: 18px; }
+.brand { display: flex; align-items: center; gap: 10px; }
+.logo { width: 30px; height: 30px; border-radius: 8px; background: #D946EF; display: flex; align-items: center; justify-content: center; }
+.brand .n { font-size: 19px; font-weight: 800; }
+.brand .i { font-size: 11px; font-weight: 700; letter-spacing: 2px; color: #D4A853; }
+.head { display: flex; flex-direction: column; gap: 6px; }
+.eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 2.5px; color: #D4A853; }
+h1 { margin: 0; font-family: 'DM Serif Display', Georgia, serif; font-style: italic; font-weight: 400; font-size: 32px; line-height: 1.15; }
+.tvbox { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; border-radius: 14px; background: rgba(217,70,239,.12); border: 1px solid rgba(217,70,239,.35); }
+.tvbox .lbl { font-size: 12px; color: #C9C2D6; }
+.tvbox .code { font-size: 20px; font-weight: 800; letter-spacing: 4px; margin-top: 2px; }
+.tvbox .state { font-size: 13px; font-weight: 700; color: #86efac; }
+.codebox label { display: block; font-size: 13px; font-weight: 600; color: #C9C2D6; margin-bottom: 6px; }
+.codebox .row { display: flex; gap: 10px; }
+.codebox input { flex: 1; min-width: 0; text-transform: uppercase; letter-spacing: 4px; font-weight: 800; font-size: 20px; }
+.tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; padding: 5px; border-radius: 14px; background: rgba(255,255,255,.06); }
+.tabs button { font: inherit; font-size: 15px; font-weight: 700; padding: 11px; border-radius: 10px; border: none; background: transparent; color: #C9C2D6; cursor: pointer; }
+.tabs button.on { background: #D946EF; color: #0E071A; }
+#f { display: flex; flex-direction: column; gap: 18px; }
+.fields { display: flex; flex-direction: column; gap: 12px; }
+label { display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #C9C2D6; }
+input { box-sizing: border-box; width: 100%; font: inherit; font-size: 16px; font-weight: 400; color: #F4F1F8; padding: 14px; border-radius: 12px; border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.06); }
+input::placeholder { color: #8E86A0; letter-spacing: normal; font-weight: 400; }
+input:focus { outline: 2px solid #D946EF; outline-offset: 1px; }
+button.send, button.small { font: inherit; font-size: 17px; font-weight: 800; padding: 16px; border-radius: 40px; border: none; background: #D946EF; color: #0E071A; cursor: pointer; }
+button.small { padding: 0 20px; font-size: 15px; }
+button:disabled { opacity: .6; }
+.error { margin: 0; background: #3b1520; border: 1px solid #9f1239; padding: 12px; border-radius: 12px; font-size: 14px; line-height: 1.5; }
+.done { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 14px; padding: 24px 0; }
+.done .ok { width: 64px; height: 64px; border-radius: 32px; background: rgba(134,239,172,.15); border: 2px solid #86efac; display: flex; align-items: center; justify-content: center; }
+.done p { margin: 0; font-size: 17px; line-height: 1.5; }
+.note { display: flex; gap: 10px; align-items: flex-start; font-size: 12.5px; line-height: 1.5; color: #C9C2D6; }
+.note svg { flex-shrink: 0; margin-top: 2px; }
